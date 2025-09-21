@@ -1,0 +1,1 @@
+# Community Tree Planting Metrics\n\n- Trees Planted: [Placeholder]\n- Volunteer Hours: [Placeholder]\n- Locations: [Placeholder]
